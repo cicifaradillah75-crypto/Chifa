@@ -1,0 +1,8 @@
+{
+  "name": "Petualangan Pancasila — Media Pembelajaran Interaktif PKN SD/MI",
+  "description": "Media pembelajaran interaktif Pendidikan Pancasila (PKN) tingkat SD/MI lengkap dengan CP, ATP, TP, materi bertahap, video pembelajaran, 5 permainan edukatif, kuis interaktif, evaluasi, dan sertifikat penghargaan. Dikembangkan oleh Cici Faradillah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
